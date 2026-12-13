@@ -2185,7 +2185,8 @@
     }
 
     function parseCSVText(text) {
-      return text.replace(/^﻿/, '').split(/?
+      return text.replace(/^﻿/, '').split(/
+?
 /).filter(l => l.trim()).map(line => {
         const res = []; let cur = '', inQ = false;
         for (let i = 0; i < line.length; i++) {
